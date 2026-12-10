@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Communicating With ROS]]
-  * [[UDPController]]
+  * [[UDP Controller]]
